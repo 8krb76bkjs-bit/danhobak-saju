@@ -257,15 +257,23 @@ function shareResult(kind){
 function shareButtonsHtml(kind){
   return '<div class="share-actions">'
     +'<button type="button" class="btn btn-share" data-share="'+kind+'"><span class="share-ic" aria-hidden="true">🔗</span>결과 공유하기</button>'
+    +'<button type="button" class="btn btn-ghost btn-copyresult" data-copyresult="'+kind+'">본문 복사</button>'
     +'<button type="button" class="btn btn-ghost btn-copylink" data-copylink="'+kind+'">링크만 복사</button>'
     +'</div>';
 }
 
+function copyResultOnly(kind){
+  var payload=getResultSharePayload(kind);
+  if(!payload||!payload.text){showShareToast(SHARE_TOAST_EMPTY);return;}
+  copyResultText(payload.text);
+}
+
 document.addEventListener('click',function(e){
-  var el=e.target&&e.target.closest?e.target.closest('[data-share],[data-copylink]'):null;
+  var el=e.target&&e.target.closest?e.target.closest('[data-share],[data-copylink],[data-copyresult]'):null;
   if(!el)return;
   e.preventDefault();
   if(el.hasAttribute('data-copylink')){copyShareUrlOnly();return;}
+  if(el.hasAttribute('data-copyresult')){copyResultOnly(el.getAttribute('data-copyresult'));return;}
   var kind=el.getAttribute('data-share');
   if(kind==='site'){shareSite();return;}
   shareResult(kind);

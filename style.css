@@ -41,3 +41,6 @@
 .toast.show{opacity:1;transform:translate(-50%,0)}
 @media(min-width:560px){.share-actions .btn{flex:0 1 auto;min-width:140px}.share-cta .share-actions{flex:0 1 auto}}
 @media(max-width:380px){.mast-share{font-size:11.5px;padding:6px 10px}}
+.share-actions .btn-share{flex:1 1 100%}
+.share-actions .btn:not(.btn-share){flex:1 1 0;min-width:0;padding-left:8px;padding-right:8px}
+@media(min-width:560px){.share-actions .btn-share{flex:0 1 auto;min-width:140px}.share-actions .btn:not(.btn-share){flex:0 1 auto;min-width:0}}
