@@ -12,9 +12,16 @@
 <meta property="og:site_name" content="단호박 도령의 뼈때리는 사주">
 <meta property="og:title" content="단호박 도령의 뼈때리는 사주">
 <meta property="og:description" content="생년월일시 하나로 보는 5단계 팩폭 사주. 매일 바뀌는 오늘의 점사·부적 카드, 2027 신년운세, 2인 궁합까지.">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="https://8krb76bkjs-bit.github.io/danhobak-saju/">
+<meta property="og:image" content="https://8krb76bkjs-bit.github.io/danhobak-saju/doryeong-og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="갓에 작은 단호박을 올리고 부채를 든 단호박 도령과 단호박 도령의 뼈때리는 사주 제목">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="단호박 도령의 뼈때리는 사주">
 <meta name="twitter:description" content="생년월일시 하나로 보는 5단계 팩폭 사주. 매일 바뀌는 오늘의 점사·부적 카드, 2027 신년운세, 2인 궁합까지.">
+<meta name="twitter:image" content="https://8krb76bkjs-bit.github.io/danhobak-saju/doryeong-og.png">
 <link rel="icon" href="doryeong.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,6 +47,7 @@
 <div class="mast-text">
 <h1 class="mast-title">단호박 도령의<br>뼈때리는 사주</h1>
 <p class="mast-sub">양력 · 한국 표준시 · 만세력 자동 풀이</p>
+<button type="button" class="mast-share" data-share="site" aria-label="친구에게 단호박 도령의 뼈때리는 사주 사이트 공유하기"><span class="share-ic" aria-hidden="true">🔗</span>친구에게 사이트 공유하기</button>
 </div>
 <div class="bubble" id="bubble" aria-live="polite"><span class="b-mark">占</span><span id="bubbleText"></span></div>
 </header>
@@ -59,6 +67,7 @@
 <div class="acts">
 <button type="button" class="btn btn-ghost" id="btnBackMine" hidden>내 사주로 돌아가기</button>
 <button type="button" class="btn btn-primary" id="btnOpenForm">다른 사람 사주 보기</button>
+<button type="button" class="btn btn-share" data-share="fortune"><span class="share-ic" aria-hidden="true">🔗</span>결과 공유하기</button>
 </div>
 <span class="viewing-tag" id="pfViewing" hidden></span>
 </div>
@@ -111,6 +120,16 @@
 </div>
 </div>
 <div class="stage-list" id="stageList"></div>
+</div>
+<div class="share-cta" id="shareCta">
+<div class="share-cta-copy">
+<span class="share-seal" aria-hidden="true">傳</span>
+<div><b>이 리포트, 혼자 보기 아깝다</b><span class="share-sub">1~5단계 전문을 그대로 복사해 친구한테 보내 줘라.</span></div>
+</div>
+<div class="share-actions">
+<button type="button" class="btn btn-share" data-share="fortune"><span class="share-ic" aria-hidden="true">🔗</span>결과 공유하기</button>
+<button type="button" class="btn btn-ghost btn-copylink" data-copylink="fortune">링크만 복사</button>
+</div>
 </div>
 </section>
 <section class="panel" id="panel-today" role="tabpanel" aria-labelledby="tab-today" hidden>
@@ -173,6 +192,12 @@
 </button>
 <div class="card-meta"><span id="cardMeta">—</span><span id="cardScore"></span></div>
 </div>
+<div class="share-row">
+<div class="share-actions">
+<button type="button" class="btn btn-share" data-share="today"><span class="share-ic" aria-hidden="true">🔗</span>결과 공유하기</button>
+<button type="button" class="btn btn-ghost btn-copylink" data-copylink="today">링크만 복사</button>
+</div>
+</div>
 </section>
 <section class="panel" id="panel-wave" role="tabpanel" aria-labelledby="tab-wave" hidden>
 <div class="sec-head">
@@ -198,6 +223,12 @@
 <div id="waveChart"></div>
 <div class="mchips" id="monthChips"></div>
 <div class="month-summary" id="monthSummary"></div>
+</div>
+<div class="share-row">
+<div class="share-actions">
+<button type="button" class="btn btn-share" data-share="wave"><span class="share-ic" aria-hidden="true">🔗</span>결과 공유하기</button>
+<button type="button" class="btn btn-ghost btn-copylink" data-copylink="wave">링크만 복사</button>
+</div>
 </div>
 </section>
 <section class="panel" id="panel-compat" role="tabpanel" aria-labelledby="tab-compat" hidden>
@@ -235,6 +266,10 @@
 </section>
 </main>
 <footer class="foot">
+<div class="foot-share">
+<div class="fs-copy"><b>친구 놈도 한번 맞아봐야겠지?</b><span>이 사주 사이트를 카톡·문자로 보내 줘라.</span></div>
+<button type="button" class="btn btn-share" data-share="site"><span class="share-ic" aria-hidden="true">🔗</span>친구에게 사이트 공유하기</button>
+</div>
 <p class="foot-note">양력 생일 · 한국 표준시(KST) 기준. 월주는 24절기 절입 시각, 시주는 태양시 보정(-30분)을 적용합니다. 일진은 0시에 바뀝니다.<br>재미와 성찰용 풀이이며, 중요한 결정은 현실의 근거로 판단하세요.</p>
 </footer>
 </div>
@@ -269,6 +304,7 @@
 </div>
 </form>
 </section>
+<div class="toast" id="shareToast" role="status" aria-live="polite" hidden></div>
 <div class="sr-only" id="live" aria-live="polite"></div>
 <script src="terms.js"></script>
 <script src="core.js"></script>
@@ -280,6 +316,7 @@
 <script src="report.js"></script>
 <script src="daily.js"></script>
 <script src="compat.js"></script>
+<script src="share.js"></script>
 <script src="ui.js"></script>
 </body>
 </html>
